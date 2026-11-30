@@ -2183,6 +2183,13 @@ button,
   font: 900 68px/1 var(--font-display);
   letter-spacing: -0.04em;
 }
+.price-featured strong {
+  font-size: 52px;
+}
+.price-featured strong small {
+  display: block;
+  margin-top: 8px;
+}
 .price-table strong small {
   font: 700 11px/1 var(--font-mono);
   letter-spacing: 0.04em;
@@ -3692,6 +3699,28 @@ button,
   background: #f1edfa;
   clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%);
 }
+.checkout-period {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-block: 12px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--checkout-line);
+}
+.checkout-period legend {
+  padding: 0;
+  color: #b0abbf;
+  font: 700 10px/1 var(--font-mono);
+}
+.checkout-period label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12px/1.4 var(--font-mono);
+  cursor: pointer;
+}
+.checkout-period input { accent-color: var(--cyan); }
+.checkout-period strong { margin-left: auto; }
 .checkout-row--pitch {
   margin: 0;
   padding-block: 14px;

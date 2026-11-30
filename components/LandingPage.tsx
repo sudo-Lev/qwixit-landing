@@ -39,6 +39,9 @@ type CopyKey =
   | "pricingBody"
   | "freeActions"
   | "unlimitedBody"
+  | "annualPlan"
+  | "monthlyUnit"
+  | "localPrice"
   | "finalA"
   | "finalB"
   | "finalBody"
@@ -487,9 +490,9 @@ function Pricing({ copy }: { copy: LandingCopy }) {
         <div className="price-featured">
           <span className="mono-label">ADVANCED</span>
           <strong>
-            $10<small>/month</small>
+            $5.99<small> USD / {copy.monthlyUnit}</small>
           </strong>
-          <p>{copy.unlimitedBody}</p>
+          <p>{copy.unlimitedBody}<br />{copy.annualPlan}<br />{copy.localPrice}</p>
           <Download label={copy.cta} compact inverse />
         </div>
       </div>

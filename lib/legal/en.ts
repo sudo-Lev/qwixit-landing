@@ -67,7 +67,7 @@ export const en: LegalLocale = {
           id: "payments",
           title: "Payments and communications",
           paragraphs: [
-            "Direct purchases are processed by Paddle, our reseller and Merchant of Record. Paddle collects the information needed for the transaction, such as your email, billing address, payment details and transaction records, and processes it under its own terms and privacy notice. We receive the purchase and subscription information needed to provide access and support; we never receive your full card number.",
+            "Direct purchases are processed by Paddle, our reseller and Merchant of Record. Paddle collects the information needed for the transaction, such as your email, billing address, payment details, transaction records, chosen billing period and applied discounts, and processes it under its own terms and privacy notice. We receive the purchase and subscription information needed to provide access and support; we never receive your full card number.",
             "Paddle sends receipts and subscription emails. We contact you only about a purchase, a support request or a significant service change. We do not send marketing emails.",
           ],
         },
@@ -145,8 +145,8 @@ export const en: LegalLocale = {
           id: "plans",
           title: "Free and paid plans",
           paragraphs: [
-            "The free plan includes 30 AI actions per calendar month. hotkeygo Advanced costs USD 10 per month, with applicable taxes included in the price shown at checkout. Paddle may show the price in your local currency.",
-            "A paid subscription renews automatically each month until cancelled. The price and features shown at checkout apply to your purchase. We may take reasonable measures against misuse, fraud or excessive automated activity.",
+            "The free plan includes 30 AI actions per calendar month. hotkeygo Advanced is available for USD 5.99 per month or USD 39.99 per year. Applicable taxes are included; Paddle shows the final price and currency at checkout.",
+            "A paid subscription renews automatically each month or year, according to the period you choose, until cancelled. A promotional discount applies only for the period stated at checkout; later renewals are charged at the regular price shown there. We may take reasonable measures against misuse, fraud or excessive automated activity.",
           ],
         },
         {
