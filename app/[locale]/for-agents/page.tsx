@@ -231,9 +231,9 @@ export default async function ForAgentsPage({ params }: { params: Promise<{ loca
               </div>
               <div>
                 <h3>Advanced</h3>
-                <strong>$10</strong>
-                <p>per month · no action counter</p>
-                <small>MONTHLY</small>
+                <strong>$5.99</strong>
+                <p>USD per month · or USD $39.99 per year</p>
+                <small>LOCAL PRICES AT CHECKOUT</small>
               </div>
             </div>
           </section>

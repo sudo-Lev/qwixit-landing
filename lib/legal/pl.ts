@@ -66,7 +66,7 @@ export const pl: LegalLocale = {
           id: "payments",
           title: "Płatności i wiadomości",
           paragraphs: [
-            "Zakupy bezpośrednie obsługuje Paddle, nasz odsprzedawca i Merchant of Record. Paddle zbiera dane potrzebne do transakcji, takie jak e-mail, adres rozliczeniowy, dane płatnicze i historia transakcji, i przetwarza je na podstawie własnych warunków i polityki prywatności. Otrzymujemy informacje o zakupie i subskrypcji potrzebne do zapewnienia dostępu i wsparcia; nigdy nie otrzymujemy pełnego numeru karty.",
+            "Zakupy bezpośrednie obsługuje Paddle, nasz odsprzedawca i Merchant of Record. Paddle zbiera dane potrzebne do transakcji, takie jak e-mail, adres rozliczeniowy, dane płatnicze, historia transakcji, wybrany okres rozliczeniowy i zastosowane rabaty, i przetwarza je na podstawie własnych warunków i polityki prywatności. Otrzymujemy informacje o zakupie i subskrypcji potrzebne do zapewnienia dostępu i wsparcia; nigdy nie otrzymujemy pełnego numeru karty.",
             "Potwierdzenia i wiadomości o subskrypcji wysyła Paddle. Kontaktujemy się z Tobą tylko w sprawie zakupu, zgłoszenia do wsparcia lub istotnej zmiany usługi. Nie wysyłamy wiadomości marketingowych.",
           ],
         },
@@ -144,8 +144,8 @@ export const pl: LegalLocale = {
           id: "plans",
           title: "Plan bezpłatny i płatny",
           paragraphs: [
-            "Plan bezpłatny obejmuje 30 działań AI w miesiącu kalendarzowym. hotkeygo Advanced kosztuje 10 USD miesięcznie, a należne podatki są wliczone w cenę wyświetlaną przy płatności. Paddle może pokazać cenę w Twojej lokalnej walucie.",
-            "Płatna subskrypcja odnawia się automatycznie co miesiąc do czasu anulowania. Do zakupu stosuje się cenę i funkcje pokazane przy płatności. Możemy podejmować rozsądne działania przeciwko nadużyciom, oszustwom lub nadmiernej zautomatyzowanej aktywności.",
+            "Plan bezpłatny obejmuje 30 działań AI w miesiącu kalendarzowym. hotkeygo Advanced kosztuje 5,99 USD miesięcznie lub 39,99 USD rocznie. Należne podatki są wliczone w cenę; Paddle pokazuje ostateczną cenę i walutę przy płatności.",
+            "Płatna subskrypcja odnawia się automatycznie co miesiąc lub co rok, zgodnie z wybranym okresem, do czasu anulowania. Rabat promocyjny obowiązuje tylko przez okres wskazany przy płatności; kolejne odnowienia są rozliczane według pokazanej tam ceny regularnej. Możemy podejmować rozsądne działania przeciwko nadużyciom, oszustwom lub nadmiernej zautomatyzowanej aktywności.",
           ],
         },
         {

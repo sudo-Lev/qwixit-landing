@@ -33,7 +33,7 @@ hotkeygo sells a fast, private workflow rather than access to AI: “Select text
 - OpenAI requests use `store: false`.
 - No user account is required.
 - The product supports light and dark themes and Reduce Motion.
-- Pricing supplied for the landing page: 30 free AI actions per calendar month; Unlimited is $10/month.
+- Pricing supplied for the landing page: 30 free AI actions per calendar month; Advanced is USD $5.99/month or USD $39.99/year.
 - Compatibility or release claims must appear only when independently verified.
 
 ## Brand Commitments
