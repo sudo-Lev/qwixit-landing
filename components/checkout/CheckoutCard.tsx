@@ -77,6 +77,8 @@ export function CheckoutCard({
 
   useEffect(() => {
     const id = readInstallationID();
+    const requestedPeriod = new URLSearchParams(window.location.hash.slice(1)).get("period");
+    if (requestedPeriod === "month" || requestedPeriod === "year") setPeriod(requestedPeriod);
     setInstallationID(id);
     if (!id) setState("missing");
   }, []);
