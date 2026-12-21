@@ -1,11 +1,18 @@
 {
-  "version": 1,
   "skills": {
     "mobile-native": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "2141766c0a370128cbee3dc004d3f254a411e54f8352e154e73b040e52070e38",
       "skillPath": "skills/mobile-native/SKILL.md",
-      "computedHash": "f221cea36642168df6d3d6d7f236237cbf1ae669138ff7df07775674223d49ad"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "ux-writing": {
+      "commit": "13b8cc03768e03fa30c6b4f65ff233ab5667dac5",
+      "computedHash": "850d593273f692a98289384b115e07adb898ae2b38cd5a3478efaa0fc999c6d7",
+      "skillPath": "skills/ux-writing/SKILL.md",
+      "source": "batuhankarasakal/Skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
