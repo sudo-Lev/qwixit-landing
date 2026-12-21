@@ -1,68 +1,7 @@
 {
   "meta": {
-    "title": "hotkeygo — One shortcut. Back to work.",
-    "description": "A native macOS menu-bar utility for selected text. Fix it in place, transform it with Actions, or understand it with read-only Peek.",
-    "ogHeadline": "ONE SHORTCUT. BACK TO WORK."
-  },
-  "header": {
-    "home": "hotkeygo home",
-    "forMacos": "FOR MACOS",
-    "modes": "MODES",
-    "download": "DOWNLOAD",
-    "language": "Language"
-  },
-  "hero": {
-    "eyebrow": "AI ON THE GO",
-    "h1a": "ONE SHORTCUT.",
-    "h1b": "BACK TO WORK.",
-    "subLead": "Your text, fixed without leaving the app.",
-    "subBody": "Select text anywhere on macOS, press one shortcut, and fix, rewrite, or translate it instantly.",
-    "subAction": "Select. Shortcut. Done.",
-    "ctaDownload": "DOWNLOAD FREE",
-    "ctaHow": "HOW IT WORKS"
-  },
-  "demo": {
-    "live": "LIVE DEMO",
-    "label": "Animated demo: hotkeygo rewriting text in place",
-    "tabsLabel": "Demo cases",
-    "cases": [
-      {
-        "id": "fix",
-        "app": "Slack — #beta",
-        "before": "hey guys the beta build is almost redy, pls test it and tell me whats broken",
-        "after": "Hey guys, the beta build is almost ready. Please test it and tell me what's broken.",
-        "verb": "PROCESSING",
-        "done": "READY",
-        "sub": "TEXT REPLACED"
-      },
-      {
-        "id": "translate",
-        "app": "Mail — Re: sync",
-        "before": "Привіт! Можемо перенести дзвінок на четвер?",
-        "after": "Hi! Can we move the call to Thursday?",
-        "verb": "PROCESSING",
-        "done": "READY",
-        "sub": "UA → EN"
-      },
-      {
-        "id": "shorten",
-        "app": "Notion — Release notes",
-        "before": "We wanted to let everyone know that the onboarding flow has been updated and it should now work correctly on all Intel-based Macs as well.",
-        "after": "Onboarding now works on Intel Macs too.",
-        "verb": "PROCESSING",
-        "done": "READY",
-        "sub": "−71% LENGTH"
-      },
-      {
-        "id": "formal",
-        "app": "Linear — KIR-214",
-        "before": "the thing is kinda slow when u open big files and sometimes it just freezes",
-        "after": "Performance degrades when opening large files, and the app occasionally freezes.",
-        "verb": "PROCESSING",
-        "done": "READY",
-        "sub": "FORMAL TONE"
-      }
-    ]
+    "title": "hotkeygo — Fix selected text without leaving the app",
+    "description": "A native macOS menu-bar utility for selected text. Fix it in place, transform it with Actions, or understand it with read-only Peek."
   },
   "heroWindow": {
     "ariaLabel": "A Notes draft with two typos and four awkward phrases. Select the text, press Option Command X, and hotkeygo corrects and tightens it in place.",
@@ -104,43 +43,24 @@
       { "draft": "let me know about", "polished": "flag", "kind": "meaning" }
     ]
   },
-  "modes": {
-    "h2a": "ONE HOTKEY.",
-    "h2b": "EVERY APP.",
-    "fixTitle": "FIX IT IN PLACE",
-    "fixCopy": "Typos, tone, translation. Tap once — repeat last action. Tap twice — the palette. Replace, insert below, or open in a card.",
-    "fixMockLabel": "hotkeygo action palette with Fix, Translate and Shorten actions.",
-    "peekTitle": "PEEK, DON'T TOUCH",
-    "peekCopy": "A floating card that translates, summarizes or clarifies the selection. Your text stays exactly as it is.",
-    "peekMockLabel": "hotkeygo Peek card showing a Ukrainian to English translation."
-  },
-  "cta": {
-    "privacy": "Text is sent only when you press the shortcut. No keystroke monitoring. Nothing retained.",
-    "download": "DOWNLOAD FOR MACOS"
-  },
-  "footer": {
-    "copyright": "hotkeygo © 2026",
-    "credit": "DEVELOPED AND DESIGNED BY LEV MISILIUK",
-    "requirements": "MACOS 14+ · APPLE SILICON & INTEL"
-  },
   "toast": {
-    "title": "COMING SOON",
-    "body": "The macOS build is almost ready."
+    "title": "NOT OUT YET",
+    "body": "hotkeygo for macOS is almost ready. Check back soon."
   },
   "landing": {
-    "cta": "MACOS — COMING SOON",
+    "cta": "COMING SOON TO MACOS",
     "navHow": "How it works",
     "navPrivacy": "Privacy",
     "navPricing": "Pricing",
     "heroStatus": "MACOS · COMING SOON",
     "heroA": "Select.",
     "heroB": "Go.",
-    "heroBody": "Fix selected text in place, choose an intentional transformation, or use read-only Peek to understand it. Then keep working.",
-    "heroNote": "FAST BY WORKFLOW · PRIVATE BY DESIGN",
+    "heroBody": "Fix selected text in place, rewrite or translate it with Actions, or read it in Peek without changing it. Then keep working.",
+    "heroNote": "FREE TO START · NO ACCOUNT",
     "race": {
       "eyebrow": "THE COPY-PASTE DETOUR",
       "title": "Skip the round trip.",
-      "lead": "A chat needs a copy, an app switch, a prompt, and a trip back. A typical hotkeygo action takes 3–5 seconds, depending on what you ask it to do.",
+      "lead": "A chat needs a copy, an app switch, a prompt and a trip back. hotkeygo takes 3–5 seconds, right in the app you’re using.",
       "chatSteps": {
         "select": "Select text",
         "copy": "Copy it (⌘C)",
@@ -173,34 +93,106 @@
       "footerMeta": "NO CHAT WINDOW · NO COPY-PASTE RETURN TRIP"
     },
     "fastTitle": "Fast by workflow",
-    "fastBody": "No chat. No prompting. No copy-paste loop. Select, shortcut, continue.",
+    "fastBody": "No chat. No prompting. No copy-paste loop.",
     "privateTitle": "Private by design",
     "privateBody": "Selected text, prompts, and results stay out of hotkeygo’s app storage and logs. No account is required.",
     "workTitleA": "Three moves.",
     "workTitleB": "No chat window.",
     "workBody": "Fix makes the smallest safe edit. Actions changes text only when you choose. Peek helps you understand it without changing the source.",
     "fixBody": "Your voice, minus the typo. Conservative corrections replace the selection in place.",
-    "actionsBody": "Choose a translation or writing change. Actions replaces your selection with the result.",
+    "actionsBody": "Pick a language or a tone. Actions replaces your selection with the result.",
     "peekBody": "Translate or explain selected text in a read-only card. The source stays unchanged.",
     "privacyTitleA": "Your text passes through.",
     "privacyTitleB": "It doesn’t move in.",
-    "privacyBody": "Concrete privacy behavior. No magic words, no dramatic promises.",
-    "transient": "Selected text is processed only when you trigger hotkeygo.",
-    "notLogged": "hotkeygo doesn’t store or log selected text, prompts, or model results.",
-    "noAccount": "No account or sign-in required.",
-    "pricingTitleA": "hotkeygo. Press.",
-    "pricingTitleB": "Fix. Go.",
-    "pricingBody": "Thirty actions arrive each calendar month. Advanced is there when hotkeygo becomes muscle memory.",
-    "freeActions": "AI actions per calendar month",
-    "unlimitedBody": "No action counter. Just the shortcut.",
-    "annualPlan": "$39.99 USD / year",
+    "privacyBody": "What happens to your text, step by step.",
+    "trust": {
+      "cards": [
+        {
+          "title": "hotkeygo keeps nothing.",
+          "body": "Text is processed only when you trigger it. hotkeygo never stores your text, prompts or results.",
+          "pills": [
+            "Not stored",
+            "No history",
+            "store: false"
+          ]
+        },
+        {
+          "title": "No account.",
+          "body": "No sign-up, no email, no password. Install and press.",
+          "pills": [
+            "No sign-up",
+            "No email"
+          ]
+        },
+        {
+          "title": "Stays out of your way.",
+          "body": "A menu-bar utility. Works in the app you’re already in.",
+          "pills": [
+            "Menu bar",
+            "Keyboard-first"
+          ]
+        }
+      ],
+      "selection": "your selection",
+      "steps": [
+        {
+          "title": "You select and press ⌥⌘X",
+          "note": "in the app you’re using"
+        },
+        {
+          "title": "One request to the model",
+          "note": "OpenAI or Anthropic, under their API terms"
+        },
+        {
+          "title": "The result replaces your text",
+          "note": "same place, same cursor"
+        },
+        {
+          "title": "Your text is gone",
+          "note": "only anonymous usage counts stay"
+        }
+      ],
+      "traceDone": "your text left the building"
+    },
+    "pricingTitleA": "Free to start.",
+    "pricingTitleB": "Advanced when it sticks.",
+    "pricingBody": "30 free actions every calendar month. Advanced gives you more once it’s muscle memory.",
+    "freeActions": "actions per calendar month",
     "monthlyUnit": "month",
     "localPrice": "Local pricing at checkout",
+    "plans": {
+      "freeRefill": "Refills every calendar month",
+      "freeTag": "Start here",
+      "freeFeatures": [
+        "Fix, Actions and Peek",
+        "Preview & Approve",
+        "No account"
+      ],
+      "advancedFeatures": [
+        "More actions every month",
+        "Fix, Actions and Peek",
+        "Preview & Approve"
+      ],
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "perMonth": "≈ $3.33 USD / month",
+      "billedYearly": "billed yearly",
+      "year": "year"
+    },
     "finalA": "Stay in the app",
     "finalB": "you’re already using.",
-    "finalBody": "Select. Shortcut. Done.",
+    "finalBody": "Select. Shortcut. Keep working.",
     "footerAgents": "For agents",
-    "footerUtility": "FAST BY WORKFLOW · PRIVATE BY DESIGN"
+    "footerUtility": "FAST BY WORKFLOW · PRIVATE BY DESIGN",
+    "fixStatus": "SMALLEST SAFE EDIT",
+    "actionsStatus": "YOU PICK THE CHANGE",
+    "peekStatus": "SOURCE UNCHANGED",
+    "homeLabel": "hotkeygo home",
+    "navLabel": "Main navigation",
+    "language": "Language",
+    "promisesLabel": "Fast and private by design",
+    "slackMockLabel": "A Slack-style chat app: a message in the #launch composer has four typos corrected in place by hotkeygo",
+    "menuBarLabel": "hotkeygo menu bar popover with About, version 1.0, Accessibility access granted, Free plan and 20 of 30 actions used, Fix shortcut Option Command X, Preview & Approve off, Settings, Quit, and Onboarding"
   },
   "coach": {
     "hero": {

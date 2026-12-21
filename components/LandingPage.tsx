@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import type { Locale } from "@/i18n/routing";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { TapLink } from "./TapLink";
@@ -7,6 +8,7 @@ import { ProductHud } from "./ProductHud";
 import { SpeedRace, type RaceCopy } from "./SpeedRace";
 import { Coach, type CoachCopy } from "./Coach";
 import { ShortcutBadge } from "./ShortcutBadge";
+import { BillingToggle } from "./BillingToggle";
 
 type CopyKey =
   | "cta"
@@ -31,24 +33,47 @@ type CopyKey =
   | "privacyTitleA"
   | "privacyTitleB"
   | "privacyBody"
-  | "transient"
-  | "notLogged"
-  | "noAccount"
   | "pricingTitleA"
   | "pricingTitleB"
   | "pricingBody"
   | "freeActions"
-  | "unlimitedBody"
-  | "annualPlan"
   | "monthlyUnit"
   | "localPrice"
   | "finalA"
   | "finalB"
   | "finalBody"
   | "footerAgents"
-  | "footerUtility";
+  | "footerUtility"
+  | "fixStatus"
+  | "actionsStatus"
+  | "peekStatus"
+  | "homeLabel"
+  | "navLabel"
+  | "language"
+  | "promisesLabel"
+  | "slackMockLabel"
+  | "menuBarLabel";
 
-export type LandingCopy = Record<CopyKey, string> & { race: RaceCopy };
+type TrustCopy = {
+  cards: { title: string; body: string; pills: string[] }[];
+  selection: string;
+  traceDone: string;
+  steps: { title: string; note: string }[];
+};
+
+type PlansCopy = {
+  freeRefill: string;
+  freeTag: string;
+  freeFeatures: string[];
+  advancedFeatures: string[];
+  monthly: string;
+  yearly: string;
+  perMonth: string;
+  billedYearly: string;
+  year: string;
+};
+
+export type LandingCopy = Record<CopyKey, string> & { race: RaceCopy; trust: TrustCopy; plans: PlansCopy };
 
 const legalFooter: Record<Locale, { privacy: string; terms: string; label: string }> = {
   en: { privacy: "Privacy Policy", terms: "Terms of Service", label: "Legal" },
@@ -72,7 +97,6 @@ function Download({
     >
       <span className="download-button__inner">
         <span>{label}</span>
-        <span aria-hidden>→</span>
       </span>
     </TapLink>
   );
@@ -99,7 +123,7 @@ function RoundTrip({ copy }: { copy: LandingCopy }) {
   return (
     <section className="section old-way" id="how-it-works">
       <SpeedRace copy={copy.race} />
-      <div className="promise-pair" aria-label="Fast and private by design">
+      <div className="promise-pair" aria-label={copy.promisesLabel}>
         <article className="promise-card promise-card--fast">
           <span className="promise-code">FAST / WORKFLOW</span>
           <h3>{copy.fastTitle}</h3>
@@ -117,34 +141,129 @@ function RoundTrip({ copy }: { copy: LandingCopy }) {
   );
 }
 
-function FixDemo() {
+/** A background app window: tells "it works in any app you type in". */
+function GhostApp({ kind, title, children }: { kind: "mail" | "notes" | "docs"; title: string; children: ReactNode }) {
   return (
-    <div
-      className="fix-demo product-panel"
-      data-coach="fix"
-      role="img"
-      aria-label="A Slack message with four typos corrected in place by hotkeygo"
-    >
-      <div className="fix-head">
+    <div className={`ghost-app ghost-app--${kind}`} aria-hidden>
+      <div className="ghost-app__bar">
         <span className="traffic">
           <i />
           <i />
           <i />
         </span>
-        <span>Slack — #launch</span>
-        <ShortcutBadge letter="X" size="compact" />
+        <span>{title}</span>
       </div>
-      <p className="fix-text">
-        <del>hey</del>
-        <ins>Hey</ins> team, the beta build is almost <del>redy</del>
-        <ins>ready</ins>. <del>pls</del>
-        <ins>Please</ins> test it and tell me <del>whats</del>
-        <ins>what’s</ins> broken<ins>.</ins>
-      </p>
-      <div className="fix-foot">
-        <span>
-          <b>5</b> FIXES · <b>0</b> REWRITES
-        </span>
+      <div className="ghost-app__body">{children}</div>
+    </div>
+  );
+}
+
+function FixDemo({ label }: { label: string }) {
+  return (
+    <div className="fix-stage" data-coach="fix">
+      <GhostApp kind="docs" title="Docs">
+        <b>Release notes</b>
+        <p>
+          The new onboarding <ins>flow</ins> ships with 0.9.
+        </p>
+        <i />
+        <i />
+      </GhostApp>
+      <GhostApp kind="notes" title="Notes">
+        <b>Launch checklist</b>
+        <p>
+          <ins>Schedule</ins> the post for Tuesday
+        </p>
+        <i />
+      </GhostApp>
+      <GhostApp kind="mail" title="Mail">
+        <span className="ghost-app__to">To: team@</span>
+        <p>
+          <ins>Thanks</ins> for the quick review!
+        </p>
+        <i />
+      </GhostApp>
+
+      <div
+        className="slack"
+        role="img"
+        aria-label={label}
+      >
+        <div className="slack__top">
+          <span className="traffic">
+            <i />
+            <i />
+            <i />
+          </span>
+          <span className="slack__nav" aria-hidden>
+            ‹ ›
+          </span>
+          <span className="slack__search">Search Launch Crew</span>
+        </div>
+        <div className="slack__main">
+          <aside className="slack__side">
+            <div className="slack__team">
+              Launch Crew <span>▾</span>
+            </div>
+            <div className="slack__group">Channels</div>
+            <div className="slack__item"># general</div>
+            <div className="slack__item is-active"># launch</div>
+            <div className="slack__item"># design</div>
+            <div className="slack__group">Direct messages</div>
+            <div className="slack__item slack__dm">
+              <i style={{ background: "#e8912d" }} />
+              Maya
+            </div>
+            <div className="slack__item slack__dm">
+              <i style={{ background: "#2eb67d" }} />
+              Oleh
+            </div>
+          </aside>
+          <section className="slack__channel">
+            <header className="slack__chan-head">
+              <b># launch</b>
+              <span>8</span>
+            </header>
+            <div className="slack__feed">
+              <div className="slack__msg">
+                <i className="slack__avatar" style={{ background: "#e8912d" }}>
+                  M
+                </i>
+                <div>
+                  <p className="slack__meta">
+                    <b>Maya</b> <span>10:42 AM</span>
+                  </p>
+                  <p>Pushed 0.9 to TestFlight. Can someone ping the team?</p>
+                </div>
+              </div>
+            </div>
+            <div className="slack__composer">
+              <div className="slack__tools" aria-hidden>
+                <b>B</b>
+                <i>I</i>
+                <s>S</s>
+                <span>&lt;/&gt;</span>
+                <span>≡</span>
+              </div>
+              <p className="fix-text">
+                <del>hey</del>
+                <ins>Hey</ins> team, the beta build is almost <del>redy</del>
+                <ins>ready</ins>. <del>pls</del>
+                <ins>Please</ins> test it and tell me <del>whats</del>
+                <ins>what’s</ins> broken<ins>.</ins>
+              </p>
+              <div className="slack__actions" aria-hidden>
+                <span>+</span>
+                <span>Aa</span>
+                <span>@</span>
+                <span className="slack__send">➤</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div className="fix-stage__hud">
         <ProductHud state="success" />
       </div>
     </div>
@@ -308,16 +427,16 @@ function Workflows({ copy, locale }: { copy: LandingCopy; locale: Locale }) {
             <ShortcutBadge letter="X" size="standard" />
             <h3>Fix</h3>
             <p>{copy.fixBody}</p>
-            <Status>SMALLEST SAFE EDIT</Status>
+            <Status>{copy.fixStatus}</Status>
           </div>
-          <FixDemo />
+          <FixDemo label={copy.slackMockLabel} />
         </article>
         <article className="workflow-row">
           <div className="workflow-copy">
             <ShortcutBadge letter="A" size="standard" />
             <h3>Actions</h3>
             <p>{copy.actionsBody}</p>
-            <Status tone="transform">INTENTIONAL TRANSFORM</Status>
+            <Status tone="transform">{copy.actionsStatus}</Status>
           </div>
           <ActionPalette locale={locale} />
         </article>
@@ -326,7 +445,7 @@ function Workflows({ copy, locale }: { copy: LandingCopy; locale: Locale }) {
             <ShortcutBadge letter="Z" size="standard" />
             <h3>Peek</h3>
             <p>{copy.peekBody}</p>
-            <Status tone="unchanged">SOURCE UNCHANGED</Status>
+            <Status tone="unchanged">{copy.peekStatus}</Status>
           </div>
           <PeekCard locale={locale} />
         </article>
@@ -335,53 +454,166 @@ function Workflows({ copy, locale }: { copy: LandingCopy; locale: Locale }) {
   );
 }
 
-function Trust({ copy }: { copy: LandingCopy }) {
-  const facts = [
-    ["TRANSIENT", copy.transient],
-    ["NOT LOGGED", copy.notLogged],
-    ["NO ACCOUNT", copy.noAccount],
+const trustIcons = [
+  <svg key="kept" viewBox="0 0 24 24" aria-hidden focusable="false">
+    <path d="M12 3 4.5 6v5.5c0 4.6 3.2 8 7.5 9.5 4.3-1.5 7.5-4.9 7.5-9.5V6z" />
+    <path d="m8.8 12 2.2 2.2 4.4-4.4" />
+  </svg>,
+  <svg key="account" viewBox="0 0 24 24" aria-hidden focusable="false">
+    <circle cx="10" cy="8" r="4" />
+    <path d="M3 21c1.5-4 4-6 7-6" />
+    <path d="m15 15 6 6M21 15l-6 6" />
+  </svg>,
+  <svg key="menubar" viewBox="0 0 24 24" aria-hidden focusable="false">
+    <rect x="3" y="4" width="18" height="13" rx="1" />
+    <path d="M3 8h18M8 21h8M12 17v4" />
+  </svg>,
+];
+
+const traceIcons = [
+  <path key="cmd" d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z" />,
+  <>
+    <path d="M22 2 11 13" />
+    <path d="M22 2 15 22 11 13 2 9z" />
+  </>,
+  <>
+    <path d="m8 3-4 4 4 4" />
+    <path d="M4 7h16" />
+    <path d="m16 21 4-4-4-4" />
+    <path d="M20 17H4" />
+  </>,
+  <>
+    <path d="M3 6h18" />
+    <path d="M8 6V4h8v2" />
+    <path d="m19 6-1 14H6L5 6" />
+    <path d="M10 11v5M14 11v5" />
+  </>,
+];
+
+type TraceLeaf = { branch: "├─" | "└─"; k: string; op?: "=" | "→"; v?: ReactNode; tag?: string; tone?: "warn" };
+
+function traceLeaves(copy: TrustCopy): TraceLeaf[][] {
+  return [
+    [{ branch: "└─", k: "text", op: "=", v: <span className="trace-del">{copy.selection}</span>, tag: "TRANSIENT" }],
+    [
+      { branch: "├─", k: "model", op: "=", v: "OpenAI · Anthropic" },
+      { branch: "├─", k: "openai.store", op: "=", v: <em>false</em> },
+      { branch: "└─", k: "anthropic.data_restriction", op: "=", v: <em>false</em> },
+    ],
+    [{ branch: "└─", k: "result", op: "→", tag: "REPLACED IN PLACE" }],
+    [
+      { branch: "├─", k: "text", op: "=", tag: "NOT KEPT", tone: "warn" },
+      { branch: "├─", k: "history", op: "=", tag: "NONE", tone: "warn" },
+      { branch: "└─", k: "usage", op: "=", v: "anon ID · model · action", tag: "NO TEXT" },
+    ],
   ];
+}
+
+const stepHeads = ["trigger", "request", "replace", "after"];
+
+function Trust({ copy }: { copy: LandingCopy }) {
+  const trust = copy.trust;
+  const leaves = traceLeaves(trust);
   return (
     <section className="trust-section" id="privacy">
       <div className="section trust-inner">
         <div className="trust-intro">
-          <span className="terminal-face">[ ¬_¬ ]</span>
+          <span className="trust-eyebrow">
+            <span className="terminal-face" aria-hidden>
+              <i>[</i> ¬_¬ <i>]</i>
+            </span>
+            {copy.privateTitle}
+          </span>
           <h2>
-            {copy.privacyTitleA}
-            <br />
-            {copy.privacyTitleB}
+            {copy.privacyTitleA} {copy.privacyTitleB}
           </h2>
           <p>{copy.privacyBody}</p>
-        </div>
-        <div className="trust-terminal" data-coach="privacy">
-          <div className="terminal-bar">
-            <span>hotkeygo / PRIVACY TRACE</span>
-            <i>LIVE</i>
+          <div className="neo">
+            <ul className="neo__in trust-claims">
+              {trust.cards.map((card, index) => (
+                <li className="trust-claim" key={card.title}>
+                  <span className="trust-claim__icon">{trustIcons[index]}</span>
+                  <div>
+                    <h3>{card.title}</h3>
+                    <p>{card.body}</p>
+                    <span className="trust-claim__tags">
+                      {card.pills.map((pill) => (
+                        <span key={pill}>{pill}</span>
+                      ))}
+                    </span>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
-          {facts.map(([title, copy], index) => (
-            <div className="trust-line" key={title}>
-              <b>{String(index + 1).padStart(2, "0")}</b>
-              <strong>{title}</strong>
-              <span>{copy}</span>
-              <i>OK</i>
-            </div>
-          ))}
-          <p className="trust-footnote">
-            OPENAI REQUESTS USE <code>STORE: FALSE</code>
-          </p>
+        </div>
+        <div className="neo neo--dark trust-trace" data-coach="privacy">
+          <div className="neo__in">
+            <header className="trust-trace__head">
+              <span className="trust-trace__path">
+                ~/hotkeygo <i>›</i> <b>privacy.trace</b>
+              </span>
+              <span className="trust-trace__chips" aria-hidden>
+                <span className="trust-trace__store">store: false</span>
+                <span className="trust-trace__live">● LIVE</span>
+              </span>
+            </header>
+            <ol className="trace">
+              {trust.steps.map((step, index) => (
+                <li className={`trace-step trace-step--${index + 1}`} key={stepHeads[index]}>
+                  <div className="trace-row trace-row--head">
+                    <span className="trace-caret" aria-hidden>
+                      ▾
+                    </span>
+                    <span className="trace-icon" aria-hidden>
+                      <svg viewBox="0 0 24 24" focusable="false">
+                        {traceIcons[index]}
+                      </svg>
+                    </span>
+                    <b>{stepHeads[index]}</b>
+                    <span className="trace-note">
+                      <strong>{step.title}</strong> · {step.note}
+                    </span>
+                    <span className="trace-no" aria-hidden>
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+                  <ul className="trace-leaves">
+                    {(leaves[index] ?? []).map((leaf) => (
+                      <li className="trace-row" key={leaf.k}>
+                        <span className="trace-branch" aria-hidden>
+                          {leaf.branch}
+                        </span>
+                        <span>{leaf.k}</span>
+                        {leaf.op && <span className="trace-op">{leaf.op}</span>}
+                        {leaf.v !== undefined && <span className="trace-value">{leaf.v}</span>}
+                        {leaf.tag && (
+                          <span className={`trace-tag${leaf.tone ? " trace-tag--warn" : ""}`}>{leaf.tag}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+            <p className="trust-trace__foot">
+              $ hotkeygo --trace <b>done</b> · {trust.traceDone}
+              <i aria-hidden>▍</i>
+            </p>
+          </div>
         </div>
       </div>
     </section>
   );
 }
 
-function MenuBarPanel() {
+function MenuBarPanel({ label }: { label: string }) {
   return (
     <div
       className="menubar-panel product-panel"
       data-coach="pricing"
       role="img"
-      aria-label="hotkeygo menu bar popover with About, version 1.0, Accessibility access granted, Free plan and 20 of 30 actions used, close shortcut Option Command X, Preview & Approve off, Settings, Quit, and Onboarding"
+      aria-label={label}
     >
       <div className="menubar-utility">
         <span className="menubar-info" aria-hidden>
@@ -469,6 +701,7 @@ function MenuBarPanel() {
   );
 }
 function Pricing({ copy }: { copy: LandingCopy }) {
+  const plans = copy.plans;
   return (
     <section className="section pricing-section" id="pricing">
       <div className="pricing-copy">
@@ -478,23 +711,56 @@ function Pricing({ copy }: { copy: LandingCopy }) {
           {copy.pricingTitleB}
         </h2>
         <p>{copy.pricingBody}</p>
-        <MenuBarPanel />
+        <MenuBarPanel label={copy.menuBarLabel} />
       </div>
       <div className="price-table">
-        <div>
-          <span className="mono-label">FREE</span>
-          <strong>30</strong>
-          <p>{copy.freeActions}</p>
-          <b>FREE · $0</b>
-        </div>
-        <div className="price-featured">
-          <span className="mono-label">ADVANCED</span>
-          <strong>
-            $5.99<small> USD / {copy.monthlyUnit}</small>
-          </strong>
-          <p>{copy.unlimitedBody}<br />{copy.annualPlan}<br />{copy.localPrice}</p>
-          <Download label={copy.cta} compact inverse />
-        </div>
+        <article className="neo plan plan--free">
+          <div className="neo__in">
+            <header className="plan__head">
+              <span className="plan__name">FREE</span>
+              <span className="plan__tag">{plans.freeTag}</span>
+            </header>
+            <div className="plan__big">
+              <strong>30</strong>
+              <span>{copy.freeActions}</span>
+            </div>
+            <p className="plan__refill">
+              <i aria-hidden>↻</i> {plans.freeRefill}
+            </p>
+            <ul className="plan__features">
+              {plans.freeFeatures.map((feature) => (
+                <li key={feature}>{feature}</li>
+              ))}
+            </ul>
+            <p className="plan__foot">FREE · $0</p>
+          </div>
+        </article>
+        <article className="neo neo--dark plan plan--advanced">
+          <div className="neo__in">
+            <header className="plan__head">
+              <span className="plan__name">ADVANCED</span>
+            </header>
+            <BillingToggle
+              labels={{
+                monthly: plans.monthly,
+                yearly: plans.yearly,
+                perMonth: plans.perMonth,
+                billedYearly: plans.billedYearly,
+                unit: copy.monthlyUnit,
+                year: plans.year,
+              }}
+              monthly={{ price: "$5.99", cents: 599 }}
+              yearly={{ price: "$39.99", cents: 3999 }}
+            />
+            <ul className="plan__features plan__features--dark">
+              {plans.advancedFeatures.map((feature) => (
+                <li key={feature}>{feature}</li>
+              ))}
+              <li>{copy.localPrice}</li>
+            </ul>
+            <Download label={copy.cta} compact inverse />
+          </div>
+        </article>
       </div>
     </section>
   );
@@ -515,7 +781,7 @@ export function LandingPage({
     <div className="site-shell">
       <Coach copy={coach} />
       <header className="site-header">
-        <a href={`/${locale}`} aria-label="hotkeygo home">
+        <a href={`/${locale}`} aria-label={copy.homeLabel}>
           <Image
             src="/brand/hotkeygo/hotkeygo-logo-for-light-bg.svg"
             alt="hotkeygo"
@@ -525,13 +791,13 @@ export function LandingPage({
             unoptimized
           />
         </a>
-        <nav aria-label="Main navigation">
+        <nav aria-label={copy.navLabel}>
           <a href="#how-it-works">{copy.navHow}</a>
           <a href="#privacy">{copy.navPrivacy}</a>
           <a href="#pricing">{copy.navPricing}</a>
         </nav>
         <div className="header-actions">
-          <LocaleSwitcher current={locale} label="Language" />
+          <LocaleSwitcher current={locale} label={copy.language} />
           <Download label={copy.cta} compact />
         </div>
       </header>
@@ -545,12 +811,19 @@ export function LandingPage({
               <span>{copy.heroB}</span>
             </h1>
             <p>{copy.heroBody}</p>
-            <div className="hero-promises" aria-label="Fast and private by design">
+            <div className="hero-promises" aria-label={copy.promisesLabel}>
               <span className="hero-promise hero-promise--fast">
-                <i /> {copy.fastTitle}
+                <svg viewBox="0 0 10 10" aria-hidden focusable="false">
+                  <path d="M6 0.5 1.8 5.6h2.9L3.9 9.5 8.2 4.3H5.3L6 0.5Z" />
+                </svg>
+                {copy.fastTitle}
               </span>
               <span className="hero-promise hero-promise--private">
-                <i /> {copy.privateTitle}
+                <svg viewBox="0 0 10 10" aria-hidden focusable="false">
+                  <path d="M3.2 4.4V3a1.8 1.8 0 0 1 3.6 0v1.4" fill="none" stroke="currentColor" strokeWidth="1.2" />
+                  <path d="M1.8 4.4h6.4v5H1.8z" />
+                </svg>
+                {copy.privateTitle}
               </span>
             </div>
             <div className="hero-actions">

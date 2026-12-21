@@ -1,68 +1,7 @@
 {
   "meta": {
-    "title": "hotkeygo — Jeden skrót klawiszowy. Wracasz do pracy.",
-    "description": "Natywne narzędzie w pasku menu macOS do pracy z zaznaczonym tekstem. Poprawiaj go na miejscu, wybieraj zmianę w Actions lub tłumacz i wyjaśniaj tekst w tylko do odczytu Peek.",
-    "ogHeadline": "JEDEN SKRÓT KLAWISZOWY. WRACASZ DO PRACY."
-  },
-  "header": {
-    "home": "hotkeygo — strona główna",
-    "forMacos": "NA MACOS",
-    "modes": "TRYBY",
-    "download": "POBIERZ",
-    "language": "Język"
-  },
-  "hero": {
-    "eyebrow": "AI W BIEGU",
-    "h1a": "JEDEN SKRÓT KLAWISZOWY.",
-    "h1b": "WRACASZ DO PRACY.",
-    "subLead": "Poprawiaj tekst bez opuszczania aplikacji.",
-    "subBody": "Zaznacz tekst w dowolnej aplikacji na macOS, naciśnij skrót i od razu go popraw, przeredaguj lub przetłumacz.",
-    "subAction": "Zaznacz. Skrót. Gotowe.",
-    "ctaDownload": "POBIERZ ZA DARMO",
-    "ctaHow": "JAK TO DZIAŁA"
-  },
-  "demo": {
-    "live": "DEMO NA ŻYWO",
-    "label": "Animowane demo: hotkeygo przeredagowuje tekst na miejscu",
-    "tabsLabel": "Przykłady",
-    "cases": [
-      {
-        "id": "fix",
-        "app": "Slack — #beta",
-        "before": "hej wszystkim beta jest prawie gotowa, przetestujcie prosze i napiszcie co nie dziala",
-        "after": "Hej wszystkim! Beta jest prawie gotowa — przetestujcie, proszę, i napiszcie, co nie działa.",
-        "verb": "PROCESSING",
-        "done": "GOTOWE",
-        "sub": "TEXT REPLACED"
-      },
-      {
-        "id": "translate",
-        "app": "Mail — Re: sync",
-        "before": "Hi! Can we move the call to Thursday?",
-        "after": "Cześć! Możemy przełożyć rozmowę na czwartek?",
-        "verb": "PROCESSING",
-        "done": "GOTOWE",
-        "sub": "EN → PL"
-      },
-      {
-        "id": "shorten",
-        "app": "Notion — Release notes",
-        "before": "Chcieliśmy poinformować wszystkich, że onboarding został zaktualizowany i teraz powinien poprawnie działać również na wszystkich Macach z procesorami Intel.",
-        "after": "Onboarding działa teraz także na Macach z Intelem.",
-        "verb": "PROCESSING",
-        "done": "GOTOWE",
-        "sub": "−68% LENGTH"
-      },
-      {
-        "id": "formal",
-        "app": "Linear — KIR-214",
-        "before": "to coś muli jak otwierasz duże pliki i czasem się po prostu zawiesza",
-        "after": "Przy otwieraniu dużych plików wydajność spada, a aplikacja czasami się zawiesza.",
-        "verb": "PROCESSING",
-        "done": "GOTOWE",
-        "sub": "FORMAL TONE"
-      }
-    ]
+    "title": "hotkeygo — Poprawiaj zaznaczony tekst bez wychodzenia z aplikacji",
+    "description": "Natywne narzędzie w pasku menu macOS do pracy z zaznaczonym tekstem. Poprawiaj go na miejscu, wybieraj zmianę w Actions lub tłumacz i wyjaśniaj tekst w tylko do odczytu Peek."
   },
   "heroWindow": {
     "ariaLabel": "Szkic w Notatkach z dwiema literówkami i czterema niezgrabnymi frazami. Zaznacz tekst, naciśnij Option Command X, a hotkeygo poprawi go na miejscu.",
@@ -104,43 +43,24 @@
       { "draft": "daj znać o wszystkich blockerach", "polished": "zgłoś wszystkie blockery", "kind": "meaning" }
     ]
   },
-  "modes": {
-    "h2a": "JEDEN SKRÓT.",
-    "h2b": "KAŻDA APKA.",
-    "fixTitle": "POPRAW NA MIEJSCU",
-    "fixCopy": "Literówki, ton, tłumaczenie. Jedno stuknięcie — powtórz ostatnią akcję. Dwa — paleta. Zamień, wstaw poniżej lub otwórz w karcie.",
-    "fixMockLabel": "Paleta akcji hotkeygo: Fix, Translate i Shorten.",
-    "peekTitle": "PODEJRZYJ, NIE RUSZAJ",
-    "peekCopy": "Pływająca karta, która tłumaczy, streszcza lub wyjaśnia zaznaczenie. Twój tekst zostaje dokładnie taki, jaki był.",
-    "peekMockLabel": "Karta hotkeygo Peek z tłumaczeniem z ukraińskiego na angielski."
-  },
-  "cta": {
-    "privacy": "Tekst jest wysyłany tylko po naciśnięciu skrótu. Żadnego monitorowania klawiszy. Nic nie jest przechowywane.",
-    "download": "POBIERZ NA MACOS"
-  },
-  "footer": {
-    "copyright": "hotkeygo © 2026",
-    "credit": "DEVELOPED AND DESIGNED BY LEV MISILIUK",
-    "requirements": "MACOS 14+ · APPLE SILICON & INTEL"
-  },
   "toast": {
-    "title": "WKRÓTCE",
-    "body": "Wersja na macOS jest prawie gotowa."
+    "title": "JESZCZE NIEDOSTĘPNY",
+    "body": "hotkeygo na macOS jest prawie gotowy. Zajrzyj wkrótce."
   },
   "landing": {
-    "cta": "MACOS — WKRÓTCE",
+    "cta": "WKRÓTCE NA MACOS",
     "navHow": "Jak to działa",
     "navPrivacy": "Prywatność",
     "navPricing": "Cennik",
     "heroStatus": "MACOS · WKRÓTCE",
     "heroA": "Zaznacz.",
     "heroB": "Działaj.",
-    "heroBody": "Poprawiaj zaznaczony tekst na miejscu, wybieraj konkretne zmiany albo użyj Peek, by go zrozumieć bez naruszania oryginału. Pracuj dalej.",
-    "heroNote": "SZYBKO DZIĘKI PROCESOWI · PRYWATNIE Z ZAŁOŻENIA",
+    "heroBody": "Poprawiaj zaznaczony tekst na miejscu, przepisuj lub tłumacz go przez Actions albo czytaj w Peek bez zmiany oryginału. Pracuj dalej.",
+    "heroNote": "DARMOWY START · BEZ KONTA",
     "race": {
       "eyebrow": "OBJAZD PRZEZ KOPIUJ–WKLEJ",
       "title": "Bez drogi tam i z powrotem.",
-      "lead": "Czat wymaga kopiowania, przełączania aplikacji, promptu i powrotu. Typowa akcja hotkeygo trwa 3–5 sekund, zależnie od wybranej akcji.",
+      "lead": "Czat wymaga kopiowania, przełączania aplikacji, promptu i powrotu. hotkeygo zajmuje 3–5 sekund w aplikacji, w której już jesteś.",
       "chatSteps": {
         "select": "Zaznacz tekst",
         "copy": "Skopiuj (⌘C)",
@@ -173,34 +93,106 @@
       "footerMeta": "BEZ OKNA CZATU · BEZ POWROTNEGO KOPIUJ–WKLEJ"
     },
     "fastTitle": "Szybko dzięki procesowi",
-    "fastBody": "Bez czatu. Bez promptów. Bez pętli kopiuj–wklej. Zaznacz, skrót, dalej.",
+    "fastBody": "Bez czatu. Bez promptów. Bez pętli kopiuj–wklej.",
     "privateTitle": "Prywatnie z założenia",
     "privateBody": "Zaznaczony tekst, prompty i wyniki nie trafiają do pamięci aplikacji hotkeygo ani jej logów. Konto nie jest potrzebne.",
     "workTitleA": "Trzy ruchy.",
     "workTitleB": "Zero okien czatu.",
     "workBody": "Fix wprowadza najmniejszą bezpieczną poprawkę. Actions zmienia tekst tylko na twoje życzenie. Peek pomaga go zrozumieć bez zmian w oryginale.",
     "fixBody": "Twój głos, tylko bez literówki. Ostrożna korekta zastępuje zaznaczenie na miejscu.",
-    "actionsBody": "Wybierz tłumaczenie lub zmianę stylu. Actions zastępuje zaznaczenie wynikiem.",
+    "actionsBody": "Wybierz język lub ton. Actions zastępuje zaznaczenie wynikiem.",
     "peekBody": "Przetłumacz lub wyjaśnij zaznaczony tekst w karcie tylko do odczytu. Oryginał pozostaje bez zmian.",
     "privacyTitleA": "Twój tekst przechodzi.",
     "privacyTitleB": "Nie zostaje na stałe.",
-    "privacyBody": "Konkretne zasady prywatności. Bez magicznych słów i wielkich obietnic.",
-    "transient": "Zaznaczony tekst jest przetwarzany tylko po uruchomieniu hotkeygo.",
-    "notLogged": "hotkeygo nie zapisuje ani nie loguje zaznaczonego tekstu, promptów i wyników modelu.",
-    "noAccount": "Nie potrzebujesz konta ani logowania.",
-    "pricingTitleA": "hotkeygo. Naciśnij.",
-    "pricingTitleB": "Popraw. Dalej.",
-    "pricingBody": "Co miesiąc dostajesz trzydzieści akcji. Advanced czeka, gdy hotkeygo wejdzie w pamięć mięśniową.",
-    "freeActions": "akcji AI na miesiąc kalendarzowy",
-    "unlimitedBody": "Bez licznika akcji. Tylko skrót.",
-    "annualPlan": "39,99 USD / rok",
+    "privacyBody": "Co dzieje się z Twoim tekstem, krok po kroku.",
+    "trust": {
+      "cards": [
+        {
+          "title": "hotkeygo nic nie zachowuje.",
+          "body": "Tekst jest przetwarzany tylko wtedy, gdy uruchomisz akcję. hotkeygo nigdy nie zapisuje Twojego tekstu, promptów ani wyników.",
+          "pills": [
+            "Bez zapisu",
+            "Bez historii",
+            "store: false"
+          ]
+        },
+        {
+          "title": "Bez konta.",
+          "body": "Bez rejestracji, e-maila i hasła. Zainstaluj i naciśnij.",
+          "pills": [
+            "Bez rejestracji",
+            "Bez e-maila"
+          ]
+        },
+        {
+          "title": "Nie wchodzi w drogę.",
+          "body": "Narzędzie w pasku menu. Działa w aplikacji, w której już jesteś.",
+          "pills": [
+            "Pasek menu",
+            "Klawiatura przede wszystkim"
+          ]
+        }
+      ],
+      "selection": "twoje zaznaczenie",
+      "steps": [
+        {
+          "title": "Zaznaczasz i naciskasz ⌥⌘X",
+          "note": "w aplikacji, w której pracujesz"
+        },
+        {
+          "title": "Jedno zapytanie do modelu",
+          "note": "OpenAI lub Anthropic, na ich warunkach API"
+        },
+        {
+          "title": "Wynik zastępuje twój tekst",
+          "note": "to samo miejsce, ten sam kursor"
+        },
+        {
+          "title": "Twojego tekstu już nie ma",
+          "note": "zostają tylko anonimowe liczniki użycia"
+        }
+      ],
+      "traceDone": "twój tekst opuścił budynek"
+    },
+    "pricingTitleA": "Zacznij za darmo.",
+    "pricingTitleB": "Advanced, gdy się przyzwyczaisz.",
+    "pricingBody": "30 darmowych akcji co miesiąc. Advanced daje więcej, gdy hotkeygo wejdzie w pamięć mięśniową.",
+    "freeActions": "akcji na miesiąc kalendarzowy",
     "monthlyUnit": "miesiąc",
     "localPrice": "Cena lokalna przy płatności",
+    "plans": {
+      "freeRefill": "Odnawiają się co miesiąc kalendarzowy",
+      "freeTag": "Zacznij tutaj",
+      "freeFeatures": [
+        "Fix, Actions i Peek",
+        "Preview & Approve",
+        "Bez konta"
+      ],
+      "advancedFeatures": [
+        "Więcej akcji co miesiąc",
+        "Fix, Actions i Peek",
+        "Preview & Approve"
+      ],
+      "monthly": "Miesięcznie",
+      "yearly": "Rocznie",
+      "perMonth": "≈ 3,33 USD / miesiąc",
+      "billedYearly": "płatne raz w roku",
+      "year": "rok"
+    },
     "finalA": "Zostań w aplikacji,",
     "finalB": "której już używasz.",
-    "finalBody": "Zaznacz. Skrót. Gotowe.",
+    "finalBody": "Zaznacz. Skrót. Pracuj dalej.",
     "footerAgents": "Dla agentów",
-    "footerUtility": "SZYBKO DZIĘKI PROCESOWI · PRYWATNIE Z ZAŁOŻENIA"
+    "footerUtility": "SZYBKO DZIĘKI PROCESOWI · PRYWATNIE Z ZAŁOŻENIA",
+    "fixStatus": "NAJMNIEJSZA BEZPIECZNA POPRAWKA",
+    "actionsStatus": "TY WYBIERASZ ZMIANĘ",
+    "peekStatus": "ORYGINAŁ BEZ ZMIAN",
+    "homeLabel": "Strona główna hotkeygo",
+    "navLabel": "Główna nawigacja",
+    "language": "Język",
+    "promisesLabel": "Szybko i prywatnie",
+    "slackMockLabel": "Czat w stylu Slacka: w wiadomości w polu #launch hotkeygo poprawia cztery literówki na miejscu",
+    "menuBarLabel": "Menu hotkeygo na pasku menu: About, wersja 1.0, dostęp Accessibility przyznany, plan Free i wykorzystano 20 z 30 akcji, skrót Fix Option Command X, Preview & Approve wyłączone, Settings, Quit i Onboarding"
   },
   "coach": {
     "hero": {

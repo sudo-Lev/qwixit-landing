@@ -9,8 +9,8 @@ pnpm build && pnpm start
 pnpm lint && pnpm typecheck
 ```
 
-- Copy & demo cases: `messages/{en,uk,pl}.json` (`demo.cases[]`).
+- Copy: `messages/{en,uk,pl}.json`. Every change to `en.json` goes into `uk.json` and `pl.json` too.
 - Design tokens & keyframes: `app/globals.css`.
-- Hero demo: `components/demo/` — `controller.ts` runs the loop on a pausable clock; `SweepText` / `WaveWord` animate via refs + rAF.
-- The demo is fully mocked: no API routes, no network calls, no env vars.
+- Page: `components/LandingPage.tsx`; the hero mock is `HeroWindow`, the chat-vs-hotkeygo race is `SpeedRace`.
+- The product mocks are fully static: no API routes, no network calls, no env vars.
 - OG image fonts live in `assets/fonts/` (read at build time).
