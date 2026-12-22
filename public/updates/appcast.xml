@@ -3,16 +3,24 @@
     <channel>
         <title>HotkeyGo</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Tue, 22 Dec 2026 13:00:23 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[hotkeygo 1.1
+
+Consistent feedback chips for completed actions.
+Seasonal decorations are on by default and can be changed in Settings.
+]]></description>
+            <enclosure url="https://www.hotkeygo.app/updates/hotkeygo-1.1.zip" length="4163446" type="application/octet-stream" sparkle:edSignature="CO4908fl6e35y1desO63vhpcCjGJnLooDtmjWV81HJZzRBMu7Rek0+39Vk2mJZVl5buQGOD4X8mZ6i66mj0+BA=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Mon, 21 Dec 2026 15:17:27 +0100</pubDate>
             <sparkle:version>2</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[hotkeygo 1.0
-
-Quick Fix, Actions and Peek from the menu bar.
-Compact settings, an About window and optional automatic updates.
-]]></description>
             <enclosure url="https://www.hotkeygo.app/updates/hotkeygo-1.0.zip" length="4163235" type="application/octet-stream" sparkle:edSignature="IMcIMZ53pD862FcIa2cggW96Nr/hc6zfkQKzghCr6pyraQSeAloPcfTtPkn2z1RThF5l9GG4pN4rvca2/3QBAg=="/>
         </item>
     </channel>
