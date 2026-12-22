@@ -54,12 +54,12 @@
     "intro": "Pobieranie powinno rozpocząć się automatycznie.",
     "fallback": "Jeśli się nie rozpoczęło,",
     "link": "pobierz hotkeygo ponownie",
-    "meta": "WERSJA 1.0 · MACOS 13 LUB NOWSZY",
+    "meta": "WERSJA {version} · MACOS {minimumVersion} LUB NOWSZY",
     "setup": "3 kroki na start",
-    "step1": "Otwórz pobrany plik",
-    "detail1": "Znajdź hotkeygo-1.0.dmg w Pobranych i otwórz go.",
+    "step1": "Znajdź hotkeygo w Pobranych",
+    "detail1": "Jeśli widzisz plik ZIP, najpierw go otwórz.",
     "step2": "Przenieś hotkeygo do Aplikacji",
-    "detail2": "Przeciągnij aplikację do folderu Aplikacje.",
+    "detail2": "Przeciągnij aplikację z Pobranych do folderu Aplikacje.",
     "step3": "Otwórz hotkeygo",
     "detail3": "Przejdź konfigurację, włącz dostępność i wypróbuj pierwszy skrót.",
     "foot": "ZAZNACZ. SKRÓT. DZIAŁAJ DALEJ.",
@@ -70,7 +70,7 @@
     "navHow": "Jak to działa",
     "navPrivacy": "Prywatność",
     "navPricing": "Cennik",
-    "heroStatus": "MACOS · WERSJA 1.0",
+    "heroStatus": "MACOS · WERSJA {version}",
     "heroA": "Zaznacz.",
     "heroB": "Działaj.",
     "heroBody": "Poprawiaj zaznaczony tekst na miejscu, przepisuj lub tłumacz go przez Actions albo czytaj w Peek bez zmiany oryginału. Pracuj dalej.",
@@ -210,7 +210,7 @@
     "language": "Język",
     "promisesLabel": "Szybko i prywatnie",
     "slackMockLabel": "Czat w stylu Slacka: w wiadomości w polu #launch hotkeygo poprawia cztery literówki na miejscu",
-    "menuBarLabel": "Menu hotkeygo na pasku menu: About, wersja 1.0, dostęp Accessibility przyznany, plan Free i wykorzystano 20 z 30 akcji, skrót Fix Option Command X, Preview & Approve wyłączone, Settings, Quit i Onboarding"
+    "menuBarLabel": "Menu hotkeygo na pasku menu: About, wersja {version}, dostęp Accessibility przyznany, plan Free i wykorzystano 20 z 30 akcji, skrót Fix Option Command X, Preview & Approve wyłączone, Settings, Quit i Onboarding"
   },
   "coach": {
     "hero": {

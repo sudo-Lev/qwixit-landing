@@ -54,12 +54,12 @@
     "intro": "Завантаження має початися автоматично.",
     "fallback": "Якщо воно не почалося,",
     "link": "завантаж hotkeygo ще раз",
-    "meta": "ВЕРСІЯ 1.0 · MACOS 13 АБО НОВІШЕ",
+    "meta": "ВЕРСІЯ {version} · MACOS {minimumVersion} АБО НОВІШЕ",
     "setup": "3 кроки до старту",
-    "step1": "Відкрий завантажений файл",
-    "detail1": "Знайди hotkeygo-1.0.dmg у Завантаженнях і відкрий його.",
+    "step1": "Знайди hotkeygo в Завантаженнях",
+    "detail1": "Якщо бачиш ZIP-архів, спочатку відкрий його.",
     "step2": "Перемісти hotkeygo в Програми",
-    "detail2": "Перетягни застосунок у папку «Програми».",
+    "detail2": "Перетягни застосунок із Завантажень у папку «Програми».",
     "step3": "Відкрий hotkeygo",
     "detail3": "Пройди налаштування, увімкни «Універсальний доступ» і спробуй перший шорткат.",
     "foot": "ВИДІЛИ. НАТИСНИ. ПРАЦЮЙ ДАЛІ.",
@@ -70,7 +70,7 @@
     "navHow": "Як це працює",
     "navPrivacy": "Приватність",
     "navPricing": "Ціна",
-    "heroStatus": "MACOS · ВЕРСІЯ 1.0",
+    "heroStatus": "MACOS · ВЕРСІЯ {version}",
     "heroA": "Виділи.",
     "heroB": "Дій.",
     "heroBody": "Виправляй виділений текст на місці, переписуй чи перекладай його через Actions або читай у Peek, не змінюючи оригінал. І працюй далі.",
@@ -210,7 +210,7 @@
     "language": "Мова",
     "promisesLabel": "Швидко і приватно",
     "slackMockLabel": "Чат у стилі Slack: у повідомленні в полі #launch hotkeygo виправляє чотири помилки прямо на місці",
-    "menuBarLabel": "Меню hotkeygo в рядку меню: About, версія 1.0, доступ Accessibility надано, тариф Free і використано 20 з 30 дій, шорткат Fix Option Command X, Preview & Approve вимкнено, Settings, Quit і Onboarding"
+    "menuBarLabel": "Меню hotkeygo в рядку меню: About, версія {version}, доступ Accessibility надано, тариф Free і використано 20 з 30 дій, шорткат Fix Option Command X, Preview & Approve вимкнено, Settings, Quit і Onboarding"
   },
   "coach": {
     "hero": {

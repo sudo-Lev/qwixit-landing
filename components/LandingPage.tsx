@@ -609,7 +609,7 @@ function Trust({ copy }: { copy: LandingCopy }) {
   );
 }
 
-function MenuBarPanel({ label }: { label: string }) {
+function MenuBarPanel({ label, version }: { label: string; version: string }) {
   return (
     <div
       className="menubar-panel product-panel"
@@ -625,7 +625,7 @@ function MenuBarPanel({ label }: { label: string }) {
             <circle cx="8" cy="4.75" r=".55" className="menubar-info__dot" />
           </svg>
         </span>
-        <span className="menubar-version">v1.0</span>
+        <span className="menubar-version">v{version}</span>
         <span className="menubar-utility-spacer" />
         <span className="menubar-access" aria-hidden>
           <span>Access</span>
@@ -702,7 +702,7 @@ function MenuBarPanel({ label }: { label: string }) {
     </div>
   );
 }
-function Pricing({ copy, locale }: { copy: LandingCopy; locale: Locale }) {
+function Pricing({ copy, locale, version }: { copy: LandingCopy; locale: Locale; version: string }) {
   const plans = copy.plans;
   return (
     <section className="section pricing-section" id="pricing">
@@ -713,7 +713,7 @@ function Pricing({ copy, locale }: { copy: LandingCopy; locale: Locale }) {
           {copy.pricingTitleB}
         </h2>
         <p>{copy.pricingBody}</p>
-        <MenuBarPanel label={copy.menuBarLabel} />
+        <MenuBarPanel label={copy.menuBarLabel} version={version} />
       </div>
       <div className="price-table">
         <article className="neo plan plan--free">
@@ -773,11 +773,13 @@ export function LandingPage({
   copy,
   heroWindow,
   coach,
+  releaseVersion,
 }: {
   locale: Locale;
   copy: LandingCopy;
   heroWindow: HeroWindowCopy;
   coach: CoachCopy;
+  releaseVersion: string;
 }) {
   return (
     <div className="site-shell">
@@ -839,7 +841,7 @@ export function LandingPage({
         <RoundTrip copy={copy} />
         <Workflows copy={copy} locale={locale} />
         <Trust copy={copy} />
-        <Pricing copy={copy} locale={locale} />
+        <Pricing copy={copy} locale={locale} version={releaseVersion} />
         <section className="final-section">
           <Image
             src="/brand/hotkeygo/hotkeygo-logo-for-dark-bg.svg"

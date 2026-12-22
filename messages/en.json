@@ -54,12 +54,12 @@
     "intro": "Your download should start automatically.",
     "fallback": "If it doesn’t start,",
     "link": "download hotkeygo again",
-    "meta": "VERSION 1.0 · MACOS 13 OR LATER",
+    "meta": "VERSION {version} · MACOS {minimumVersion} OR LATER",
     "setup": "3 steps to get started",
-    "step1": "Open the downloaded file",
-    "detail1": "Find hotkeygo-1.0.dmg in Downloads and open it.",
+    "step1": "Find hotkeygo in Downloads",
+    "detail1": "If you see a ZIP file, open it first.",
     "step2": "Move hotkeygo to Applications",
-    "detail2": "Drag the app into the Applications folder.",
+    "detail2": "Drag the app from Downloads into Applications.",
     "step3": "Open hotkeygo",
     "detail3": "Follow the setup to enable Accessibility and try your first shortcut.",
     "foot": "SELECT. SHORTCUT. KEEP GOING.",
@@ -70,7 +70,7 @@
     "navHow": "How it works",
     "navPrivacy": "Privacy",
     "navPricing": "Pricing",
-    "heroStatus": "MACOS · VERSION 1.0",
+    "heroStatus": "MACOS · VERSION {version}",
     "heroA": "Select.",
     "heroB": "Go.",
     "heroBody": "Fix selected text in place, rewrite or translate it with Actions, or read it in Peek without changing it. Then keep working.",
@@ -210,7 +210,7 @@
     "language": "Language",
     "promisesLabel": "Fast and private by design",
     "slackMockLabel": "A Slack-style chat app: a message in the #launch composer has four typos corrected in place by hotkeygo",
-    "menuBarLabel": "hotkeygo menu bar popover with About, version 1.0, Accessibility access granted, Free plan and 20 of 30 actions used, Fix shortcut Option Command X, Preview & Approve off, Settings, Quit, and Onboarding"
+    "menuBarLabel": "hotkeygo menu bar popover with About, version {version}, Accessibility access granted, Free plan and 20 of 30 actions used, Fix shortcut Option Command X, Preview & Approve off, Settings, Quit, and Onboarding"
   },
   "coach": {
     "hero": {

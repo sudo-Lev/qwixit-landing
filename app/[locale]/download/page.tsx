@@ -2,13 +2,14 @@ import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { DownloadStart } from "@/components/DownloadStart";
 import type { Locale } from "@/i18n/routing";
-
-const downloadURL = "/downloads/hotkeygo-1.0.dmg";
+import { latestRelease } from "@/lib/release";
 
 export default async function DownloadPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale as Locale);
   const t = await getTranslations("downloadPage");
+  const release = latestRelease();
+  const downloadURL = release.downloadPath;
   const steps = [1, 2, 3] as const;
 
   return (
@@ -26,7 +27,7 @@ export default async function DownloadPage({ params }: { params: Promise<{ local
           <h1 id="download-title">{t("title")}<br /><span>{t("accent")}</span></h1>
           <p>{t("intro")}</p>
           <p className="download-fallback">{t("fallback")} <a href={downloadURL} download aria-label={t("downloadLabel")}>{t("link")}</a>.</p>
-          <div className="download-meta"><span>[ ^_- ]</span> {t("meta")}</div>
+          <div className="download-meta"><span>[ ^_- ]</span> {t("meta", { version: release.version, minimumVersion: release.minimumSystemVersion })}</div>
         </section>
         <section className="download-setup" aria-labelledby="setup-title">
           <div className="download-setup-head"><span>{t("setup")}</span><span aria-hidden>↘</span></div>
