@@ -1,0 +1,7 @@
+{
+  "terms": {
+    "email": ["e-mail"]
+  },
+  "names": ["hotkeygo", "Fix", "Actions", "Peek", "Advanced", "macOS"],
+  "ignore": ["lib/legal/**"]
+}

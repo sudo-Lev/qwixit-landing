@@ -43,9 +43,8 @@
       { "draft": "let me know about", "polished": "flag", "kind": "meaning" }
     ]
   },
-  "toast": {
-    "title": "NOT OUT YET",
-    "body": "hotkeygo for macOS is almost ready. Check back soon."
+  "forAgents": {
+    "availability": "Available"
   },
   "downloadPage": {
     "back": "Back to hotkeygo",
@@ -224,6 +223,6 @@
     "peek": "Can't read it? ⌥⌘Z translates in a card. The original stays untouched.",
     "privacy": "Your text passes through. Not stored, not logged. Not even by me.",
     "pricing": "30 free actions a month. Nervous? Turn on Preview & Approve first.",
-    "final": "See you in your menu bar soon."
+    "final": "See you in your menu bar."
   }
 }

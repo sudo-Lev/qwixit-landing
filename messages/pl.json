@@ -43,9 +43,8 @@
       { "draft": "daj znać o wszystkich blockerach", "polished": "zgłoś wszystkie blockery", "kind": "meaning" }
     ]
   },
-  "toast": {
-    "title": "JESZCZE NIEDOSTĘPNY",
-    "body": "hotkeygo na macOS jest prawie gotowy. Zajrzyj wkrótce."
+  "forAgents": {
+    "availability": "Dostępny"
   },
   "downloadPage": {
     "back": "Wróć do hotkeygo",
@@ -224,6 +223,6 @@
     "peek": "Nie rozumiesz? ⌥⌘Z przetłumaczy w karcie. Oryginał zostaje nietknięty.",
     "privacy": "Tekst tylko przechodzi. Nie jest zapisywany ani logowany. Nawet przeze mnie.",
     "pricing": "30 darmowych akcji miesięcznie. Stresujesz się? Najpierw włącz Preview & Approve.",
-    "final": "Do zobaczenia wkrótce na pasku menu."
+    "final": "Do zobaczenia na pasku menu."
   }
 }

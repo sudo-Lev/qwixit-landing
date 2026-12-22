@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { ShortcutBadge } from "@/components/ShortcutBadge";
 import { SITE_URL } from "@/lib/site";
@@ -64,6 +64,7 @@ export default async function ForAgentsPage({ params }: { params: Promise<{ loca
   const locale = localeParam as Locale;
   setRequestLocale(locale);
   const label = labels[locale] ?? labels.en;
+  const t = await getTranslations("forAgents");
   const canonicalUrl = `${SITE_URL}/${locale}/for-agents`;
 
   const productJsonLd = {
@@ -77,7 +78,7 @@ export default async function ForAgentsPage({ params }: { params: Promise<{ loca
     url: canonicalUrl,
     offers: [
       { "@type": "Offer", name: "Free", price: "0", priceCurrency: "USD" },
-      { "@type": "Offer", name: "Advanced", price: "10", priceCurrency: "USD" },
+      { "@type": "Offer", name: "Advanced", price: "5.99", priceCurrency: "USD" },
     ],
   };
 
@@ -149,7 +150,7 @@ export default async function ForAgentsPage({ params }: { params: Promise<{ loca
               </div>
               <div>
                 <dt>Availability</dt>
-                <dd>Coming soon</dd>
+                <dd>{t("availability")}</dd>
               </div>
             </dl>
           </section>
