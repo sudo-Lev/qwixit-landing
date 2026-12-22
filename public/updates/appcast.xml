@@ -3,6 +3,18 @@
     <channel>
         <title>HotkeyGo</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Tue, 22 Dec 2026 14:04:36 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[hotkeygo 1.2
+
+Clearer error messages with next steps when the AI service or model is unavailable.
+]]></description>
+            <enclosure url="https://www.hotkeygo.app/updates/hotkeygo-1.2.zip" length="4162208" type="application/octet-stream" sparkle:edSignature="EriACb3fJXBqK/p6neHh+sycP1tWRaU7oxf4tKWlvO82Bcyq0gGlWh5RKVr2IkfL9cAQmx0yw0ZA2F3We+9VBw=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Tue, 22 Dec 2026 13:00:23 +0100</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -22,6 +34,11 @@ Seasonal decorations are on by default and can be changed in Settings.
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://www.hotkeygo.app/updates/hotkeygo-1.0.zip" length="4163235" type="application/octet-stream" sparkle:edSignature="IMcIMZ53pD862FcIa2cggW96Nr/hc6zfkQKzghCr6pyraQSeAloPcfTtPkn2z1RThF5l9GG4pN4rvca2/3QBAg=="/>
+            <description sparkle:format="plain-text"><![CDATA[hotkeygo 1.0
+
+Quick Fix, Actions and Peek from the menu bar.
+Compact settings, an About window and optional automatic updates.
+]]></description>
         </item>
     </channel>
 </rss>
