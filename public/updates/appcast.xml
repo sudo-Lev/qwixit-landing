@@ -4,7 +4,7 @@
         <title>HotkeyGo</title>
         <item>
             <title>1.2</title>
-            <pubDate>Tue, 22 Dec 2026 14:04:36 +0100</pubDate>
+            <pubDate>Tue, 22 Dec 2026 21:03:05 +0100</pubDate>
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
@@ -12,7 +12,7 @@
 
 Clearer error messages with next steps when the AI service or model is unavailable.
 ]]></description>
-            <enclosure url="https://www.hotkeygo.app/updates/hotkeygo-1.2.zip" length="4162208" type="application/octet-stream" sparkle:edSignature="EriACb3fJXBqK/p6neHh+sycP1tWRaU7oxf4tKWlvO82Bcyq0gGlWh5RKVr2IkfL9cAQmx0yw0ZA2F3We+9VBw=="/>
+            <enclosure url="https://www.hotkeygo.app/updates/hotkeygo-1.2-branded.dmg" length="4139594" type="application/octet-stream" sparkle:edSignature="0yB/QcOxUjmlUYyT5Q4BmG7GJmPu1X48bzUKq3jEOTgA2K/Jd9D9kwdmVJw+iYVvSO96JyngUMSPh0Tek6XYCA=="/>
         </item>
         <item>
             <title>1.1</title>

@@ -75,7 +75,7 @@ export function latestReleaseFromAppcast(
       url.password ||
       url.search ||
       url.hash ||
-      !/^\/updates\/[a-zA-Z0-9][a-zA-Z0-9._-]*\.zip$/.test(url.pathname) ||
+      !/^\/updates\/[a-zA-Z0-9][a-zA-Z0-9._-]*\.(?:zip|dmg)$/.test(url.pathname) ||
       !/^\d+$/.test(lengthString) ||
       !Number.isSafeInteger(length) ||
       length < 1 ||
@@ -91,6 +91,8 @@ export function latestReleaseFromAppcast(
   const latest = releases[0];
   if (!latest || releases[1]?.build === latest.build)
     throw new Error("No unique stable release in appcast");
+  if (!latest.downloadPath.endsWith(".dmg"))
+    throw new Error("The latest Sparkle release must use a branded DMG");
   const archive = join(publicDirectory, latest.downloadPath);
   if (statSync(archive).size !== latest.length) {
     throw new Error("Latest appcast archive size does not match the published file");
