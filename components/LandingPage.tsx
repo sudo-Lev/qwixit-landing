@@ -83,16 +83,18 @@ const legalFooter: Record<Locale, { privacy: string; terms: string; label: strin
 
 function Download({
   label,
+  locale,
   compact = false,
   inverse = false,
 }: {
   label: string;
+  locale: Locale;
   compact?: boolean;
   inverse?: boolean;
 }) {
   return (
     <TapLink
-      download
+      href={`/${locale}/download`}
       className={`download-button ${compact ? "download-button--compact" : ""} ${inverse ? "download-button--inverse" : ""}`}
     >
       <span className="download-button__inner">
@@ -700,7 +702,7 @@ function MenuBarPanel({ label }: { label: string }) {
     </div>
   );
 }
-function Pricing({ copy }: { copy: LandingCopy }) {
+function Pricing({ copy, locale }: { copy: LandingCopy; locale: Locale }) {
   const plans = copy.plans;
   return (
     <section className="section pricing-section" id="pricing">
@@ -758,7 +760,7 @@ function Pricing({ copy }: { copy: LandingCopy }) {
               ))}
               <li>{copy.localPrice}</li>
             </ul>
-            <Download label={copy.cta} compact inverse />
+            <Download locale={locale} label={copy.cta} compact inverse />
           </div>
         </article>
       </div>
@@ -798,7 +800,7 @@ export function LandingPage({
         </nav>
         <div className="header-actions">
           <LocaleSwitcher current={locale} label={copy.language} />
-          <Download label={copy.cta} compact />
+          <Download locale={locale} label={copy.cta} compact />
         </div>
       </header>
       <main>
@@ -827,7 +829,7 @@ export function LandingPage({
               </span>
             </div>
             <div className="hero-actions">
-              <Download label={copy.cta} />
+              <Download locale={locale} label={copy.cta} />
               <ShortcutBadge letter="X" size="large" />
             </div>
             <small className="hero-note">{copy.heroNote}</small>
@@ -837,7 +839,7 @@ export function LandingPage({
         <RoundTrip copy={copy} />
         <Workflows copy={copy} locale={locale} />
         <Trust copy={copy} />
-        <Pricing copy={copy} />
+        <Pricing copy={copy} locale={locale} />
         <section className="final-section">
           <Image
             src="/brand/hotkeygo/hotkeygo-logo-for-dark-bg.svg"
@@ -853,7 +855,7 @@ export function LandingPage({
           </h2>
           <p>{copy.finalBody}</p>
           <div className="final-actions" data-coach="final">
-            <Download label={copy.cta} inverse />
+            <Download locale={locale} label={copy.cta} inverse />
             <ShortcutBadge letter="X" size="large" inverse />
           </div>
           <span className="final-face">[ ^_- ] &nbsp; READY WHEN YOU ARE</span>

@@ -34,7 +34,7 @@ export const agentContextText = `# hotkeygo
 
 - Free: 30 AI actions per calendar month.
 - Advanced: USD 5.99 per month or USD 39.99 per year, with no action counter. Paddle shows the applicable local price at checkout.
-- The macOS build is currently marked as coming soon on the public website.
+- The macOS build is available to download from the public website.
 
 ## Positioning
 
