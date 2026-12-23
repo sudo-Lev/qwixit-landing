@@ -1,3 +1,5 @@
+import { SITE_URL } from "@/lib/site";
+
 export const agentContextText = `# hotkeygo
 
 > A native macOS menu-bar utility that fixes or transforms selected text in place, without making the user leave the app they are working in.
@@ -49,8 +51,8 @@ hotkeygo sells a faster, quieter writing workflow rather than access to AI. Its 
 
 ## Canonical links
 
-- Website: https://qwixit.app/
-- Agent-readable context: https://qwixit.app/llms.txt
+- Website: ${SITE_URL}/
+- Agent-readable context: ${SITE_URL}/llms.txt
 
 Last updated: 2026-11-04
 `;
