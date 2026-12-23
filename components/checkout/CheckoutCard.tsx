@@ -165,11 +165,13 @@ export function CheckoutCard({
               </span>
             </div>
           </div>
-          <fieldset className="checkout-row checkout-period">
-            <legend>Billing period</legend>
-            <label><input type="radio" name="billing-period" checked={period === "month"} onChange={() => setPeriod("month")} /> Monthly <strong>{prices.month ?? "USD $5.99"}</strong></label>
-            <label><input type="radio" name="billing-period" checked={period === "year"} onChange={() => setPeriod("year")} /> Yearly <strong>{prices.year ?? "USD $39.99"}</strong></label>
-          </fieldset>
+          <div className="checkout-row checkout-row--period">
+            <fieldset className="checkout-period">
+              <legend>Billing period</legend>
+              <label><input type="radio" name="billing-period" checked={period === "month"} onChange={() => setPeriod("month")} /> Monthly <strong>{prices.month ?? "USD $5.99"}</strong></label>
+              <label><input type="radio" name="billing-period" checked={period === "year"} onChange={() => setPeriod("year")} /> Yearly <strong>{prices.year ?? "USD $39.99"}</strong></label>
+            </fieldset>
+          </div>
           <p className="checkout-row checkout-row--pitch">
             More room to work. No action counter. Cancel anytime.
           </p>
