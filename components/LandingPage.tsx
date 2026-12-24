@@ -9,9 +9,11 @@ import { SpeedRace, type RaceCopy } from "./SpeedRace";
 import { Coach, type CoachCopy } from "./Coach";
 import { ShortcutBadge } from "./ShortcutBadge";
 import { BillingToggle } from "./BillingToggle";
+import { SendToMac, type SendToMacCopy } from "./SendToMac";
 
 type CopyKey =
   | "cta"
+  | "ctaHandheld"
   | "navHow"
   | "navPrivacy"
   | "navPricing"
@@ -83,11 +85,13 @@ const legalFooter: Record<Locale, { privacy: string; terms: string; label: strin
 
 function Download({
   label,
+  handheldLabel,
   locale,
   compact = false,
   inverse = false,
 }: {
   label: string;
+  handheldLabel: string;
   locale: Locale;
   compact?: boolean;
   inverse?: boolean;
@@ -98,7 +102,10 @@ function Download({
       className={`download-button ${compact ? "download-button--compact" : ""} ${inverse ? "download-button--inverse" : ""}`}
     >
       <span className="download-button__inner">
-        <span>{label}</span>
+        <span>
+          <span className="for-desktop">{label}</span>
+          <span className="for-handheld">{handheldLabel}</span>
+        </span>
       </span>
     </TapLink>
   );
@@ -760,7 +767,7 @@ function Pricing({ copy, locale, version }: { copy: LandingCopy; locale: Locale;
               ))}
               <li>{copy.localPrice}</li>
             </ul>
-            <Download locale={locale} label={copy.cta} compact inverse />
+            <Download locale={locale} label={copy.cta} handheldLabel={copy.ctaHandheld} compact inverse />
           </div>
         </article>
       </div>
@@ -773,12 +780,14 @@ export function LandingPage({
   copy,
   heroWindow,
   coach,
+  sendToMac,
   releaseVersion,
 }: {
   locale: Locale;
   copy: LandingCopy;
   heroWindow: HeroWindowCopy;
   coach: CoachCopy;
+  sendToMac: SendToMacCopy;
   releaseVersion: string;
 }) {
   return (
@@ -802,7 +811,7 @@ export function LandingPage({
         </nav>
         <div className="header-actions">
           <LocaleSwitcher current={locale} label={copy.language} />
-          <Download locale={locale} label={copy.cta} compact />
+          <Download locale={locale} label={copy.cta} handheldLabel={copy.ctaHandheld} compact />
         </div>
       </header>
       <main>
@@ -830,9 +839,12 @@ export function LandingPage({
                 {copy.privateTitle}
               </span>
             </div>
-            <div className="hero-actions">
-              <Download locale={locale} label={copy.cta} />
+            <div className="hero-actions for-desktop">
+              <Download locale={locale} label={copy.cta} handheldLabel={copy.ctaHandheld} />
               <ShortcutBadge letter="X" size="large" />
+            </div>
+            <div className="for-handheld">
+              <SendToMac copy={sendToMac} locale={locale} />
             </div>
             <small className="hero-note">{copy.heroNote}</small>
           </div>
@@ -857,7 +869,7 @@ export function LandingPage({
           </h2>
           <p>{copy.finalBody}</p>
           <div className="final-actions" data-coach="final">
-            <Download locale={locale} label={copy.cta} inverse />
+            <Download locale={locale} label={copy.cta} handheldLabel={copy.ctaHandheld} inverse />
             <ShortcutBadge letter="X" size="large" inverse />
           </div>
           <span className="final-face">[ ^_- ] &nbsp; READY WHEN YOU ARE</span>

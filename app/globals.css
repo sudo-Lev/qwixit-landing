@@ -4927,3 +4927,74 @@ button,
   .download-header { min-height: 72px; }
   .download-intro h1 { font-size: clamp(38px, 9vw, 58px); }
 }
+
+/* Phones and tablets: the Mac download becomes "send it to my Mac". data-device is set in <head> (lib/device.ts). */
+html:not([data-device="handheld"]) .for-handheld,
+html[data-device="handheld"] .for-desktop {
+  display: none !important;
+}
+.send-to-mac {
+  max-width: 430px;
+  margin-top: 30px;
+}
+.send-to-mac__lead {
+  margin: 0 0 20px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.send-to-mac .download-button {
+  width: 100%;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.send-to-mac .download-button__inner {
+  min-height: 52px;
+}
+.send-to-mac__more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-top: 8px;
+}
+.send-to-mac__more a,
+.send-to-mac__more button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 700 14px/1.4 var(--font-sans, inherit);
+  text-decoration: underline;
+  text-decoration-color: var(--violet);
+  text-underline-offset: 4px;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+.send-to-mac__more a:active,
+.send-to-mac__more button:active {
+  color: var(--violet);
+}
+.send-to-mac__type {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.send-to-mac__type b {
+  color: var(--ink);
+  font: 700 14px/1.5 var(--font-mono);
+  white-space: nowrap;
+}
+.send-to-mac__status {
+  min-height: 21px;
+  margin: 8px 0 0;
+  color: var(--green-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}

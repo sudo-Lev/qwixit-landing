@@ -5,6 +5,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
 import { routing } from "@/i18n/routing";
+import { DEVICE_SCRIPT } from "@/lib/device";
 import { SITE_URL } from "@/lib/site";
 import "../globals.css";
 
@@ -96,7 +97,10 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={`${jetbrains.variable} ${unbounded.variable}`}>
+    <html lang={locale} className={`${jetbrains.variable} ${unbounded.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: DEVICE_SCRIPT }} />
+      </head>
       <body>
         {children}
         <Analytics />

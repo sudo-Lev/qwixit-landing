@@ -22,7 +22,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   return (
     <MotionProvider>
-      <LandingPage locale={locale as Locale} copy={landingCopy} heroWindow={heroWindowCopy} coach={coachCopy} releaseVersion={release.version} />
+      <LandingPage locale={locale as Locale} copy={landingCopy} heroWindow={heroWindowCopy} coach={coachCopy} sendToMac={messages.sendToMac} releaseVersion={release.version} />
     </MotionProvider>
   );
 }
